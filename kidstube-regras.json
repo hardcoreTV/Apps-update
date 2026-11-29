@@ -1,12 +1,5 @@
 {
   "versao": 1,
-  "servidores": [
-    {"tipo": "piped", "url": "https://api.piped.private.coffee"},
-    {"tipo": "piped", "url": "https://pipedapi.ducks.party"},
-    {"tipo": "inv", "url": "https://yt.chocolatemoo53.com"}
-  ],
-  "chave_api": "",
-  "sponsorblock": "https://sponsor.ajay.app",
   "secoes": [
     {
       "categories": [
