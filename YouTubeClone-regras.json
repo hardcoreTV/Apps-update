@@ -1,35 +1,159 @@
 {
-  "versao": 1,
+  "versao": 2,
   "servidores": [
-    {"tipo": "piped", "url": "https://api.piped.private.coffee"},
-    {"tipo": "piped", "url": "https://pipedapi.ducks.party"},
-    {"tipo": "inv", "url": "https://yt.chocolatemoo53.com"}
+    {
+      "tipo": "piped",
+      "url": "https://api.piped.private.coffee"
+    },
+    {
+      "tipo": "piped",
+      "url": "https://pipedapi.ducks.party"
+    },
+    {
+      "tipo": "inv",
+      "url": "https://yt.chocolatemoo53.com"
+    }
   ],
   "chave_api": "",
   "sponsorblock": "https://sponsor.ajay.app",
   "secoes": [
-    { "key": "filmes", "title": "🎬 Filmes", "q": "filme completo dublado português", "min": 3000 },
-    { "key": "faroeste", "title": "🤠 Filmes de faroeste", "q": "filme de faroeste completo dublado", "min": 3000 },
-    { "key": "acao", "title": "💥 Ação e aventura", "q": "filme de ação completo dublado", "min": 3000 },
-    { "key": "artes_marciais", "title": "🥋 Artes marciais", "q": "filme artes marciais completo dublado", "min": 3000 },
-    { "key": "terror", "title": "👻 Terror e suspense", "q": "filme de terror completo dublado", "min": 3000 },
-    { "key": "comedia", "title": "😂 Comédia", "q": "filme de comédia completo dublado", "min": 3000 },
-    { "key": "ficcao", "title": "🚀 Ficção científica", "q": "filme ficção científica completo dublado", "min": 3000 },
-    { "key": "drama", "title": "🎭 Drama", "q": "filme de drama completo dublado", "min": 3000 },
-    { "key": "animes", "title": "🎌 Animes", "q": "anime completo dublado português", "min": 1200 },
-    { "key": "desenhos", "title": "🖍️ Desenhos clássicos", "q": "desenho animado completo dublado", "min": 1200 },
-    { "key": "animais", "title": "🦁 Animais e vida selvagem", "q": "documentário animais vida selvagem português", "min": 1200 },
-    { "key": "natureza", "title": "🌿 Natureza", "q": "documentário natureza paisagens português brasil", "min": 1200 },
-    { "key": "espaco", "title": "🌌 Espaço e universo", "q": "documentário espaço astronomia universo português", "min": 1500 },
-    { "key": "ciencia", "title": "🔬 Ciência e tecnologia", "q": "documentário ciência tecnologia português", "min": 1500 },
-    { "key": "historia", "title": "⚔️ História e guerra", "q": "documentário história guerra completo português", "min": 1800 },
-    { "key": "antiguidade", "title": "🏛️ Civilizações antigas", "q": "documentário egito roma civilizações antigas português", "min": 1500 },
-    { "key": "misterio", "title": "🕵️ Mistério e crimes", "q": "documentário mistério investigação português", "min": 1500 },
-    { "key": "viagens", "title": "🗺️ Viagens e culturas", "q": "documentário viagem culturas mundo português", "min": 1500 },
-    { "key": "corridas", "title": "🏎️ Corridas e carros", "q": "documentário corridas carros automobilismo português", "min": 1500 },
-    { "key": "esportes", "title": "🥊 Lutas e esportes", "q": "luta completa esporte documentário português", "min": 1800 },
-    { "key": "musica", "title": "🎸 Shows e música", "q": "show completo ao vivo música", "min": 2400 },
-    { "key": "culinaria", "title": "🍳 Culinária", "q": "receita completa culinária gastronomia português", "min": 1200 },
-    { "key": "humor", "title": "🎙️ Comédia e stand-up", "q": "stand up comedy completo português", "min": 1800 }
+    {
+      "key": "filmes",
+      "title": "Filmes",
+      "q": "filme completo dublado português",
+      "min": 3000
+    },
+    {
+      "key": "faroeste",
+      "title": "Filmes de faroeste",
+      "q": "filme de faroeste completo dublado",
+      "min": 3000
+    },
+    {
+      "key": "acao",
+      "title": "Ação e aventura",
+      "q": "filme de ação completo dublado",
+      "min": 3000
+    },
+    {
+      "key": "artes_marciais",
+      "title": "Artes marciais",
+      "q": "filme artes marciais completo dublado",
+      "min": 3000
+    },
+    {
+      "key": "terror",
+      "title": "Terror e suspense",
+      "q": "filme de terror completo dublado",
+      "min": 3000
+    },
+    {
+      "key": "comedia",
+      "title": "Comédia",
+      "q": "filme de comédia completo dublado",
+      "min": 3000
+    },
+    {
+      "key": "ficcao",
+      "title": "Ficção científica",
+      "q": "filme ficção científica completo dublado",
+      "min": 3000
+    },
+    {
+      "key": "drama",
+      "title": "Drama",
+      "q": "filme de drama completo dublado",
+      "min": 3000
+    },
+    {
+      "key": "animes",
+      "title": "Animes",
+      "q": "anime completo dublado português",
+      "min": 1200
+    },
+    {
+      "key": "desenhos",
+      "title": "Desenhos clássicos",
+      "q": "desenho animado completo dublado",
+      "min": 1200
+    },
+    {
+      "key": "animais",
+      "title": "Animais e vida selvagem",
+      "q": "documentário animais vida selvagem português",
+      "min": 1200
+    },
+    {
+      "key": "natureza",
+      "title": "Natureza",
+      "q": "documentário natureza paisagens português brasil",
+      "min": 1200
+    },
+    {
+      "key": "espaco",
+      "title": "Espaço e universo",
+      "q": "documentário espaço astronomia universo português",
+      "min": 1500
+    },
+    {
+      "key": "ciencia",
+      "title": "Ciência e tecnologia",
+      "q": "documentário ciência tecnologia português",
+      "min": 1500
+    },
+    {
+      "key": "historia",
+      "title": "História e guerra",
+      "q": "documentário história guerra completo português",
+      "min": 1800
+    },
+    {
+      "key": "antiguidade",
+      "title": "Civilizações antigas",
+      "q": "documentário egito roma civilizações antigas português",
+      "min": 1500
+    },
+    {
+      "key": "misterio",
+      "title": "Mistério e crimes",
+      "q": "documentário mistério investigação português",
+      "min": 1500
+    },
+    {
+      "key": "viagens",
+      "title": "Viagens e culturas",
+      "q": "documentário viagem culturas mundo português",
+      "min": 1500
+    },
+    {
+      "key": "corridas",
+      "title": "Corridas e carros",
+      "q": "documentário corridas carros automobilismo português",
+      "min": 1500
+    },
+    {
+      "key": "esportes",
+      "title": "Lutas e esportes",
+      "q": "luta completa esporte documentário português",
+      "min": 1800
+    },
+    {
+      "key": "musica",
+      "title": "Shows e música",
+      "q": "show completo ao vivo música",
+      "min": 2400
+    },
+    {
+      "key": "culinaria",
+      "title": "Culinária",
+      "q": "receita completa culinária gastronomia português",
+      "min": 1200
+    },
+    {
+      "key": "humor",
+      "title": "Comédia e stand-up",
+      "q": "stand up comedy completo português",
+      "min": 1800
+    }
   ]
 }
