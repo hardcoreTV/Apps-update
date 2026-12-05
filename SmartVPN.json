@@ -1,5 +1,20 @@
 {
   "versionCode": 1,
   "versionName": "1.0",
-  "apkUrl": "https://www.dropbox.com/scl/fi/agmrbypf67f2f8elodqwg/SmartVPN.apk?rlkey=f1ogys15vw1h28bwhpqhmewyo&st=bz6aveij&dl=1"
+  "apkUrl": "https://www.dropbox.com/scl/fi/agmrbypf67f2f8elodqwg/SmartVPN.apk?rlkey=f1ogys15vw1h28bwhpqhmewyo&st=bz6aveij&dl=1",
+  "warp": {
+    "apiBase": "https://api.cloudflareclient.com/v0a2483",
+    "clientVersion": "a-6.81-2410012252.0",
+    "userAgent": "okhttp/3.12.1",
+    "mtu": 1280,
+    "dns": "1.1.1.1, 1.0.0.1",
+    "accountVersion": 1,
+    "endpoints": [
+      "162.159.192.1:2408",
+      "162.159.192.1:500",
+      "162.159.192.1:4500",
+      "162.159.193.1:2408",
+      "engage.cloudflareclient.com:2408"
+    ]
+  }
 }
