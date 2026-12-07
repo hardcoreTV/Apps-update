@@ -1,159 +1,433 @@
 {
-  "versao": 2,
-  "servidores": [
-    {
-      "tipo": "piped",
-      "url": "https://api.piped.private.coffee"
-    },
-    {
-      "tipo": "piped",
-      "url": "https://pipedapi.ducks.party"
-    },
-    {
-      "tipo": "inv",
-      "url": "https://yt.chocolatemoo53.com"
-    }
-  ],
-  "chave_api": "",
-  "sponsorblock": "https://sponsor.ajay.app",
+  "versao": 3,
   "secoes": [
     {
-      "key": "filmes",
-      "title": "Filmes",
-      "q": "filme completo dublado português",
-      "min": 3000
+      "key": "aovivo",
+      "title": "🔴 Futebol ao vivo agora",
+      "q": "futebol ao vivo agora",
+      "min": 0,
+      "live": true
     },
     {
-      "key": "faroeste",
-      "title": "Filmes de faroeste",
-      "q": "filme de faroeste completo dublado",
-      "min": 3000
+      "key": "hoje",
+      "title": "⚽ Gols de hoje",
+      "q": "gols de hoje futebol",
+      "min": 120
     },
     {
-      "key": "acao",
-      "title": "Ação e aventura",
-      "q": "filme de ação completo dublado",
-      "min": 3000
+      "key": "rodada",
+      "title": "🇧🇷 Brasileirão: melhores momentos",
+      "q": "melhores momentos brasileirão rodada",
+      "min": 120
     },
     {
-      "key": "artes_marciais",
-      "title": "Artes marciais",
-      "q": "filme artes marciais completo dublado",
-      "min": 3000
+      "key": "lib",
+      "title": "🏆 Libertadores",
+      "q": "libertadores melhores momentos",
+      "min": 120
     },
     {
-      "key": "terror",
-      "title": "Terror e suspense",
-      "q": "filme de terror completo dublado",
-      "min": 3000
+      "key": "champ",
+      "title": "🌍 Champions League",
+      "q": "champions league melhores momentos",
+      "min": 120
     },
     {
-      "key": "comedia",
-      "title": "Comédia",
-      "q": "filme de comédia completo dublado",
-      "min": 3000
-    },
-    {
-      "key": "ficcao",
-      "title": "Ficção científica",
-      "q": "filme ficção científica completo dublado",
-      "min": 3000
-    },
-    {
-      "key": "drama",
-      "title": "Drama",
-      "q": "filme de drama completo dublado",
-      "min": 3000
-    },
-    {
-      "key": "animes",
-      "title": "Animes",
-      "q": "anime completo dublado português",
-      "min": 1200
-    },
-    {
-      "key": "desenhos",
-      "title": "Desenhos clássicos",
-      "q": "desenho animado completo dublado",
-      "min": 1200
-    },
-    {
-      "key": "animais",
-      "title": "Animais e vida selvagem",
-      "q": "documentário animais vida selvagem português",
-      "min": 1200
-    },
-    {
-      "key": "natureza",
-      "title": "Natureza",
-      "q": "documentário natureza paisagens português brasil",
-      "min": 1200
-    },
-    {
-      "key": "espaco",
-      "title": "Espaço e universo",
-      "q": "documentário espaço astronomia universo português",
-      "min": 1500
-    },
-    {
-      "key": "ciencia",
-      "title": "Ciência e tecnologia",
-      "q": "documentário ciência tecnologia português",
-      "min": 1500
-    },
-    {
-      "key": "historia",
-      "title": "História e guerra",
-      "q": "documentário história guerra completo português",
-      "min": 1800
-    },
-    {
-      "key": "antiguidade",
-      "title": "Civilizações antigas",
-      "q": "documentário egito roma civilizações antigas português",
-      "min": 1500
-    },
-    {
-      "key": "misterio",
-      "title": "Mistério e crimes",
-      "q": "documentário mistério investigação português",
-      "min": 1500
-    },
-    {
-      "key": "viagens",
-      "title": "Viagens e culturas",
-      "q": "documentário viagem culturas mundo português",
-      "min": 1500
-    },
-    {
-      "key": "corridas",
-      "title": "Corridas e carros",
-      "q": "documentário corridas carros automobilismo português",
-      "min": 1500
-    },
-    {
-      "key": "esportes",
-      "title": "Lutas e esportes",
-      "q": "luta completa esporte documentário português",
-      "min": 1800
-    },
-    {
-      "key": "musica",
-      "title": "Shows e música",
-      "q": "show completo ao vivo música",
-      "min": 2400
-    },
-    {
-      "key": "culinaria",
-      "title": "Culinária",
-      "q": "receita completa culinária gastronomia português",
-      "min": 1200
-    },
-    {
-      "key": "humor",
-      "title": "Comédia e stand-up",
-      "q": "stand up comedy completo português",
-      "min": 1800
+      "key": "selecao",
+      "title": "🌎 Seleção Brasileira",
+      "q": "seleção brasileira melhores momentos",
+      "min": 120
     }
-  ]
+  ],
+  "categorias": {
+    "aovivo": [
+      {
+        "key": "av-0",
+        "title": "Futebol ao vivo agora",
+        "q": "futebol ao vivo agora",
+        "min": 0,
+        "live": true
+      },
+      {
+        "key": "av-1",
+        "title": "Jogos ao vivo hoje",
+        "q": "jogo de futebol ao vivo hoje",
+        "min": 0,
+        "live": true
+      },
+      {
+        "key": "av-2",
+        "title": "Brasileirão ao vivo",
+        "q": "brasileirão ao vivo",
+        "min": 0,
+        "live": true
+      },
+      {
+        "key": "av-3",
+        "title": "Debate e mesa redonda ao vivo",
+        "q": "mesa redonda futebol ao vivo",
+        "min": 0,
+        "live": true
+      },
+      {
+        "key": "av-4",
+        "title": "Rádio e narração ao vivo",
+        "q": "narração futebol ao vivo rádio",
+        "min": 0,
+        "live": true
+      }
+    ],
+    "gols": [
+      {
+        "key": "go-0",
+        "title": "Gols de hoje",
+        "q": "gols de hoje futebol",
+        "min": 120
+      },
+      {
+        "key": "go-1",
+        "title": "Melhores gols da rodada",
+        "q": "melhores gols da rodada brasileirão",
+        "min": 120
+      },
+      {
+        "key": "go-2",
+        "title": "Gols da semana",
+        "q": "gols da semana futebol",
+        "min": 120
+      },
+      {
+        "key": "go-3",
+        "title": "Golaços",
+        "q": "golaços futebol os melhores",
+        "min": 120
+      },
+      {
+        "key": "go-4",
+        "title": "Defesas incríveis",
+        "q": "melhores defesas goleiro futebol",
+        "min": 120
+      },
+      {
+        "key": "go-5",
+        "title": "Dribles e jogadas",
+        "q": "melhores dribles jogadas futebol",
+        "min": 120
+      },
+      {
+        "key": "go-6",
+        "title": "Gols históricos",
+        "q": "gols históricos futebol",
+        "min": 120
+      }
+    ],
+    "brasileirao": [
+      {
+        "key": "br-0",
+        "title": "Melhores momentos da rodada",
+        "q": "melhores momentos brasileirão rodada",
+        "min": 120
+      },
+      {
+        "key": "br-1",
+        "title": "Gols do Brasileirão Série A",
+        "q": "gols brasileirão série A",
+        "min": 120
+      },
+      {
+        "key": "br-2",
+        "title": "Brasileirão Série B",
+        "q": "melhores momentos brasileirão série B",
+        "min": 120
+      },
+      {
+        "key": "br-3",
+        "title": "Classificação e tabela",
+        "q": "classificação tabela brasileirão análise",
+        "min": 120
+      },
+      {
+        "key": "br-4",
+        "title": "Clássicos brasileiros",
+        "q": "clássico brasileirão melhores momentos",
+        "min": 120
+      },
+      {
+        "key": "br-5",
+        "title": "Campeonato Paulista e Carioca",
+        "q": "melhores momentos campeonato paulista carioca",
+        "min": 120
+      }
+    ],
+    "sulamerica": [
+      {
+        "key": "sa-0",
+        "title": "Libertadores: melhores momentos",
+        "q": "libertadores melhores momentos",
+        "min": 120
+      },
+      {
+        "key": "sa-1",
+        "title": "Sul-Americana",
+        "q": "copa sul-americana melhores momentos",
+        "min": 120
+      },
+      {
+        "key": "sa-2",
+        "title": "Copa do Brasil",
+        "q": "copa do brasil melhores momentos",
+        "min": 120
+      },
+      {
+        "key": "sa-3",
+        "title": "Gols da Libertadores",
+        "q": "gols libertadores",
+        "min": 120
+      },
+      {
+        "key": "sa-4",
+        "title": "Mundial de Clubes",
+        "q": "mundial de clubes melhores momentos",
+        "min": 120
+      }
+    ],
+    "europa": [
+      {
+        "key": "eu-0",
+        "title": "Champions League: melhores momentos",
+        "q": "champions league melhores momentos",
+        "min": 120
+      },
+      {
+        "key": "eu-1",
+        "title": "Gols da Champions",
+        "q": "gols champions league",
+        "min": 120
+      },
+      {
+        "key": "eu-2",
+        "title": "Premier League",
+        "q": "premier league melhores momentos",
+        "min": 120
+      },
+      {
+        "key": "eu-3",
+        "title": "La Liga",
+        "q": "la liga melhores momentos",
+        "min": 120
+      },
+      {
+        "key": "eu-4",
+        "title": "Serie A italiana",
+        "q": "serie A melhores momentos",
+        "min": 120
+      },
+      {
+        "key": "eu-5",
+        "title": "Bundesliga",
+        "q": "bundesliga melhores momentos",
+        "min": 120
+      },
+      {
+        "key": "eu-6",
+        "title": "Ligue 1 e Portugal",
+        "q": "ligue 1 liga portugal melhores momentos",
+        "min": 120
+      }
+    ],
+    "selecoes": [
+      {
+        "key": "se-0",
+        "title": "Seleção Brasileira",
+        "q": "seleção brasileira melhores momentos",
+        "min": 120
+      },
+      {
+        "key": "se-1",
+        "title": "Copa do Mundo: gols e lances",
+        "q": "copa do mundo melhores momentos gols",
+        "min": 120
+      },
+      {
+        "key": "se-2",
+        "title": "Copa do Mundo: jogos históricos",
+        "q": "copa do mundo jogos históricos",
+        "min": 120
+      },
+      {
+        "key": "se-3",
+        "title": "Eliminatórias",
+        "q": "eliminatórias copa do mundo melhores momentos",
+        "min": 120
+      },
+      {
+        "key": "se-4",
+        "title": "Copa América e Eurocopa",
+        "q": "copa américa eurocopa melhores momentos",
+        "min": 120
+      },
+      {
+        "key": "se-5",
+        "title": "Futebol feminino",
+        "q": "futebol feminino melhores momentos",
+        "min": 120
+      }
+    ],
+    "times": [
+      {
+        "key": "ti-0",
+        "title": "Flamengo",
+        "q": "flamengo melhores momentos gols",
+        "min": 120
+      },
+      {
+        "key": "ti-1",
+        "title": "Palmeiras",
+        "q": "palmeiras melhores momentos gols",
+        "min": 120
+      },
+      {
+        "key": "ti-2",
+        "title": "Corinthians",
+        "q": "corinthians melhores momentos gols",
+        "min": 120
+      },
+      {
+        "key": "ti-3",
+        "title": "São Paulo",
+        "q": "são paulo fc melhores momentos gols",
+        "min": 120
+      },
+      {
+        "key": "ti-4",
+        "title": "Santos",
+        "q": "santos fc melhores momentos gols",
+        "min": 120
+      },
+      {
+        "key": "ti-5",
+        "title": "Vasco",
+        "q": "vasco melhores momentos gols",
+        "min": 120
+      },
+      {
+        "key": "ti-6",
+        "title": "Fluminense",
+        "q": "fluminense melhores momentos gols",
+        "min": 120
+      },
+      {
+        "key": "ti-7",
+        "title": "Botafogo",
+        "q": "botafogo melhores momentos gols",
+        "min": 120
+      },
+      {
+        "key": "ti-8",
+        "title": "Grêmio",
+        "q": "grêmio melhores momentos gols",
+        "min": 120
+      },
+      {
+        "key": "ti-9",
+        "title": "Internacional",
+        "q": "internacional melhores momentos gols",
+        "min": 120
+      },
+      {
+        "key": "ti-10",
+        "title": "Atlético-MG",
+        "q": "atlético mineiro melhores momentos gols",
+        "min": 120
+      },
+      {
+        "key": "ti-11",
+        "title": "Cruzeiro",
+        "q": "cruzeiro melhores momentos gols",
+        "min": 120
+      },
+      {
+        "key": "ti-12",
+        "title": "Real Madrid",
+        "q": "real madrid melhores momentos",
+        "min": 120
+      },
+      {
+        "key": "ti-13",
+        "title": "Barcelona",
+        "q": "barcelona melhores momentos",
+        "min": 120
+      },
+      {
+        "key": "ti-14",
+        "title": "Manchester City e Liverpool",
+        "q": "manchester city liverpool melhores momentos",
+        "min": 120
+      }
+    ],
+    "completos": [
+      {
+        "key": "jc-0",
+        "title": "Jogos completos Brasileirão",
+        "q": "jogo completo brasileirão",
+        "min": 3000
+      },
+      {
+        "key": "jc-1",
+        "title": "Jogos completos Libertadores",
+        "q": "jogo completo libertadores",
+        "min": 3000
+      },
+      {
+        "key": "jc-2",
+        "title": "Jogos completos Champions",
+        "q": "jogo completo champions league",
+        "min": 3000
+      },
+      {
+        "key": "jc-3",
+        "title": "Finais históricas",
+        "q": "final completa histórica futebol",
+        "min": 3000
+      },
+      {
+        "key": "jc-4",
+        "title": "Jogos da Seleção",
+        "q": "jogo completo seleção brasileira",
+        "min": 3000
+      }
+    ],
+    "noticias": [
+      {
+        "key": "no-0",
+        "title": "Notícias do futebol hoje",
+        "q": "notícias futebol hoje",
+        "min": 120
+      },
+      {
+        "key": "no-1",
+        "title": "Mercado da bola",
+        "q": "mercado da bola transferências hoje",
+        "min": 120
+      },
+      {
+        "key": "no-2",
+        "title": "Bastidores e entrevistas",
+        "q": "bastidores futebol entrevista coletiva",
+        "min": 120
+      },
+      {
+        "key": "no-3",
+        "title": "Análises e debates",
+        "q": "análise debate futebol rodada",
+        "min": 120
+      },
+      {
+        "key": "no-4",
+        "title": "Arbitragem e polêmicas",
+        "q": "arbitragem polêmica lance futebol",
+        "min": 120
+      }
+    ]
+  }
 }
