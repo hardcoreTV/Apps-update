@@ -1,60 +1,159 @@
 {
-  "versao": 3,
-  "app": "Kids Tube",
-  "secoes": [
-    {"key": "crianca", "title": "🎈 Infantil", "q": "criança infantil", "min": 1200, "max": 40, "dmax": 7200},
-    {"key": "desenhos", "title": "🖍️ Desenhos", "q": "desenho animado completo dublado infantil", "min": 1200, "max": 40, "dmax": 7200},
-    {"key": "infantis", "title": "🧸 Desenhos infantis", "q": "desenhos infantis completos dublado", "min": 1200, "max": 40, "dmax": 7200},
-    {"key": "religiosos", "title": "✝️ Desenhos religiosos", "q": "desenho bíblico infantil completo dublado", "min": 1200, "max": 40, "dmax": 7200},
-    {"key": "historias", "title": "📖 Histórias infantis", "q": "história infantil animada dublado", "min": 600, "max": 40, "dmax": 7200},
-    {"key": "educativos", "title": "🧩 Desenhos educativos", "q": "desenho educativo infantil dublado", "min": 600, "max": 40, "dmax": 7200},
-    {"key": "Numberblocks", "title": "🔢 Numberblocks", "q": "Numberblocks em Português Brasil", "min": 600, "max": 40, "dmax": 7200},
-    {"key": "MariaClara", "title": "👧👦 Maria Clara & JP", "q": "Maria Clara & JP", "min": 600, "max": 40, "dmax": 7200},
-    {"key": "Booba", "title": "🐻‍❄️ Booba", "q": "Booba Português – Desenho Animado Infantil", "min": 600, "max": 40, "dmax": 7200},
-    {"key": "SimonSuperCoelho", "title": "🐰 Simon Super Coelho", "q": "Simon Super Coelho Português Brasileiro", "min": 600, "max": 40, "dmax": 7200},
-    {"key": "CocoFroco", "title": "🐒 Coco Froco", "q": "Coco Froco Português", "min": 600, "max": 40, "dmax": 7200},
-    {"key": "MayaKids", "title": "🎀 Maya Kids", "q": "Maya Kids", "min": 600, "max": 40, "dmax": 7200},
-    {"key": "KidsFunnySongs", "title": "🎵 Kids Funny Songs", "q": "Kids Funny Songs", "min": 600, "max": 40, "dmax": 7200},
-    {"key": "TurmaPakaraka", "title": "🎪 Turma da Pakaraka", "q": "Turma da Pakaraka", "min": 600, "max": 40, "dmax": 7200},
-    {"key": "KidsRomaShow", "title": "⭐ Kids Roma Show", "q": "Kids Roma Show", "min": 600, "max": 40, "dmax": 7200},
-    {"key": "TurmaKidseCia", "title": "🎉 Turma Kids e Cia", "q": "Turma Kids e Cia", "min": 600, "max": 40, "dmax": 7200},
-    {"key": "LUCCASTOON", "title": "🦭 LUCCAS TOON", "q": "LUCCAS TOON", "min": 600, "max": 40, "dmax": 7200},
-    {"key": "OSAVENTUREIROS", "title": "🦸 OS AVENTUREIROS", "q": "OS AVENTUREIROS", "min": 600, "max": 40, "dmax": 7200},
-    {"key": "ESCOLAFANTASTICAOFICIAL", "title": "🏫 ESCOLA FANTÁSTICA OFICIAL", "q": "ESCOLA FANTÁSTICA OFICIAL", "min": 600, "max": 40, "dmax": 7200},
-    {"key": "DianaandRomaPRT", "title": "👑 Diana and Roma PRT", "q": "Diana and Roma PRT", "min": 600, "max": 40, "dmax": 7200},
-    {"key": "LikeNastyaPRT", "title": "🦄 Like Nastya PRT", "q": "Like Nastya PRT", "min": 600, "max": 40, "dmax": 7200},
-    {"key": "roblox", "title": "🎮 Roblox", "q": "roblox ptbr", "min": 600, "max": 40, "dmax": 7200}
+  "versao": 2,
+  "servidores": [
+    {
+      "tipo": "piped",
+      "url": "https://api.piped.private.coffee"
+    },
+    {
+      "tipo": "piped",
+      "url": "https://pipedapi.ducks.party"
+    },
+    {
+      "tipo": "inv",
+      "url": "https://yt.chocolatemoo53.com"
+    }
   ],
-  "categorias": {
-    "desenhos": [
-      {"key": "de-animados", "title": "🖍️ Desenhos", "q": "desenho animado completo dublado infantil", "min": 1200, "max": 40, "dmax": 7200},
-      {"key": "de-infantis", "title": "🧸 Desenhos infantis", "q": "desenhos infantis completos dublado", "min": 1200, "max": 40, "dmax": 7200},
-      {"key": "de-numberblocks", "title": "🔢 Numberblocks", "q": "Numberblocks em Português Brasil", "min": 600, "max": 40, "dmax": 7200},
-      {"key": "de-booba", "title": "🐻‍❄️ Booba", "q": "Booba Português – Desenho Animado Infantil", "min": 600, "max": 40, "dmax": 7200},
-      {"key": "de-simon", "title": "🐰 Simon Super Coelho", "q": "Simon Super Coelho Português Brasileiro", "min": 600, "max": 40, "dmax": 7200},
-      {"key": "de-coco", "title": "🐒 Coco Froco", "q": "Coco Froco Português", "min": 600, "max": 40, "dmax": 7200},
-      {"key": "de-luccas", "title": "🦭 LUCCAS TOON", "q": "LUCCAS TOON", "min": 600, "max": 40, "dmax": 7200}
-    ],
-    "educativos": [
-      {"key": "ed-educativos", "title": "🧩 Desenhos educativos", "q": "desenho educativo infantil dublado", "min": 600, "max": 40, "dmax": 7200},
-      {"key": "ed-numeros", "title": "🔢 Numberblocks", "q": "Numberblocks em Português Brasil", "min": 600, "max": 40, "dmax": 7200},
-      {"key": "ed-escola", "title": "🏫 ESCOLA FANTÁSTICA OFICIAL", "q": "ESCOLA FANTÁSTICA OFICIAL", "min": 600, "max": 40, "dmax": 7200}
-    ],
-    "historias": [
-      {"key": "hi-historias", "title": "📖 Histórias infantis", "q": "história infantil animada dublado", "min": 600, "max": 40, "dmax": 7200},
-      {"key": "hi-aventureiros", "title": "🦸 OS AVENTUREIROS", "q": "OS AVENTUREIROS", "min": 600, "max": 40, "dmax": 7200},
-      {"key": "hi-pakaraka", "title": "🎪 Turma da Pakaraka", "q": "Turma da Pakaraka", "min": 600, "max": 40, "dmax": 7200},
-      {"key": "hi-musicas", "title": "🎵 Kids Funny Songs", "q": "Kids Funny Songs", "min": 600, "max": 40, "dmax": 7200},
-      {"key": "hi-mariaclara", "title": "👧👦 Maria Clara & JP", "q": "Maria Clara & JP", "min": 600, "max": 40, "dmax": 7200},
-      {"key": "hi-maya", "title": "🎀 Maya Kids", "q": "Maya Kids", "min": 600, "max": 40, "dmax": 7200},
-      {"key": "hi-roma", "title": "⭐ Kids Roma Show", "q": "Kids Roma Show", "min": 600, "max": 40, "dmax": 7200},
-      {"key": "hi-turmakids", "title": "🎉 Turma Kids e Cia", "q": "Turma Kids e Cia", "min": 600, "max": 40, "dmax": 7200},
-      {"key": "hi-diana", "title": "👑 Diana and Roma PRT", "q": "Diana and Roma PRT", "min": 600, "max": 40, "dmax": 7200},
-      {"key": "hi-nastya", "title": "🦄 Like Nastya PRT", "q": "Like Nastya PRT", "min": 600, "max": 40, "dmax": 7200},
-      {"key": "hi-roblox", "title": "🎮 Roblox", "q": "roblox ptbr", "min": 600, "max": 40, "dmax": 7200}
-    ],
-    "religiosos": [
-      {"key": "bi-religiosos", "title": "✝️ Desenhos religiosos", "q": "desenho bíblico infantil completo dublado", "min": 1200, "max": 40, "dmax": 7200}
-    ]
-  }
+  "chave_api": "",
+  "sponsorblock": "https://sponsor.ajay.app",
+  "secoes": [
+    {
+      "key": "filmes",
+      "title": "Filmes",
+      "q": "filme completo dublado português",
+      "min": 3000
+    },
+    {
+      "key": "faroeste",
+      "title": "Filmes de faroeste",
+      "q": "filme de faroeste completo dublado",
+      "min": 3000
+    },
+    {
+      "key": "acao",
+      "title": "Ação e aventura",
+      "q": "filme de ação completo dublado",
+      "min": 3000
+    },
+    {
+      "key": "artes_marciais",
+      "title": "Artes marciais",
+      "q": "filme artes marciais completo dublado",
+      "min": 3000
+    },
+    {
+      "key": "terror",
+      "title": "Terror e suspense",
+      "q": "filme de terror completo dublado",
+      "min": 3000
+    },
+    {
+      "key": "comedia",
+      "title": "Comédia",
+      "q": "filme de comédia completo dublado",
+      "min": 3000
+    },
+    {
+      "key": "ficcao",
+      "title": "Ficção científica",
+      "q": "filme ficção científica completo dublado",
+      "min": 3000
+    },
+    {
+      "key": "drama",
+      "title": "Drama",
+      "q": "filme de drama completo dublado",
+      "min": 3000
+    },
+    {
+      "key": "animes",
+      "title": "Animes",
+      "q": "anime completo dublado português",
+      "min": 1200
+    },
+    {
+      "key": "desenhos",
+      "title": "Desenhos clássicos",
+      "q": "desenho animado completo dublado",
+      "min": 1200
+    },
+    {
+      "key": "animais",
+      "title": "Animais e vida selvagem",
+      "q": "documentário animais vida selvagem português",
+      "min": 1200
+    },
+    {
+      "key": "natureza",
+      "title": "Natureza",
+      "q": "documentário natureza paisagens português brasil",
+      "min": 1200
+    },
+    {
+      "key": "espaco",
+      "title": "Espaço e universo",
+      "q": "documentário espaço astronomia universo português",
+      "min": 1500
+    },
+    {
+      "key": "ciencia",
+      "title": "Ciência e tecnologia",
+      "q": "documentário ciência tecnologia português",
+      "min": 1500
+    },
+    {
+      "key": "historia",
+      "title": "História e guerra",
+      "q": "documentário história guerra completo português",
+      "min": 1800
+    },
+    {
+      "key": "antiguidade",
+      "title": "Civilizações antigas",
+      "q": "documentário egito roma civilizações antigas português",
+      "min": 1500
+    },
+    {
+      "key": "misterio",
+      "title": "Mistério e crimes",
+      "q": "documentário mistério investigação português",
+      "min": 1500
+    },
+    {
+      "key": "viagens",
+      "title": "Viagens e culturas",
+      "q": "documentário viagem culturas mundo português",
+      "min": 1500
+    },
+    {
+      "key": "corridas",
+      "title": "Corridas e carros",
+      "q": "documentário corridas carros automobilismo português",
+      "min": 1500
+    },
+    {
+      "key": "esportes",
+      "title": "Lutas e esportes",
+      "q": "luta completa esporte documentário português",
+      "min": 1800
+    },
+    {
+      "key": "musica",
+      "title": "Shows e música",
+      "q": "show completo ao vivo música",
+      "min": 2400
+    },
+    {
+      "key": "culinaria",
+      "title": "Culinária",
+      "q": "receita completa culinária gastronomia português",
+      "min": 1200
+    },
+    {
+      "key": "humor",
+      "title": "Comédia e stand-up",
+      "q": "stand up comedy completo português",
+      "min": 1800
+    }
+  ]
 }
