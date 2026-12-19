@@ -1,11 +1,7 @@
-{
-  "app": "RadioTube",
-  "versao": 1,
-  "regras": {
-    "aviso": "",
-    "bloqueadas": [],
-    "complementar_online": "auto",
-    "limite_online": 400
-  },
-  "radios": []
-}
+"regras": {
+  "aviso": "",
+  "bloqueadas": [],
+  "complementar_online": "auto",
+  "limite_online": 400,
+  "estados_online": ["GO"]
+},
