@@ -1,1 +1,36 @@
-sssssssssssssssss
+{
+  "app": "RadioTube",
+  "versao_dados": 12,
+  "atualizado_em": "2026-12-18",
+
+  "regras": {
+    "tempo_limite_segundos": 5,
+    "aviso": "",
+    "bloqueadas": ["id-de-radio-que-voce-nao-quer"]
+  },
+
+  "atualizacao": {
+    "versao_nova": "1.2.0",
+    "codigo_versao_nova": 12,
+    "versao_minima": 10,
+    "obrigatoria": false,
+    "link_apk": "https://github.com/SEU_USUARIO/SEU_REPO/releases/download/v1.2.0/radiotube.apk",
+    "novidades": "Novas rádios de Goiás e correções."
+  },
+
+  "radios": [
+    {
+      "id": "radio-exemplo-fm",
+      "nome": "Rádio Exemplo FM",
+      "stream": "https://exemplo.com.br/stream.mp3",
+      "stream_alternativo": "",
+      "cidade": "Iporá",
+      "estado": "GO",
+      "genero": "Sertanejo",
+      "origem": "manual",
+      "ativa": true,
+      "falhas_seguidas": 0,
+      "ultima_checagem": "2026-12-18"
+    }
+  ]
+}
