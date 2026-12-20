@@ -1,6 +1,13 @@
 {
-  "versao": 1,
+  "versao": 2,
   "filtros": "languages=pt",
+  "fonte": {
+    "busca": [
+      "https://sepiasearch.org",
+      "https://search.joinpeertube.org"
+    ],
+    "tendencia": "brasil"
+  },
   "secoes": [
     {
       "t": "trend",
@@ -15,46 +22,53 @@
       "live": true
     },
     {
+      "key": "filmes",
+      "title": "🎬 Filmes",
+      "q": "filme completo",
+      "min": 120,
+      "channel": "film"
+    },
+    {
       "key": "musica",
       "title": "🎵 Música brasileira",
       "q": "música brasileira",
-      "min": 120,
+      "min": 60,
       "channel": "music"
     },
     {
       "key": "humor",
       "title": "😂 Humor",
       "q": "humor comédia",
-      "min": 60,
+      "min": 30,
       "channel": "fun"
     },
     {
       "key": "esportes",
       "title": "⚽ Esportes",
-      "q": "esportes melhores momentos",
-      "min": 60,
+      "q": "futebol esportes",
+      "min": 30,
       "channel": "sport"
     },
     {
       "key": "noticias",
       "title": "📰 Notícias",
-      "q": "notícias brasil hoje",
-      "min": 60,
+      "q": "notícias brasil",
+      "min": 30,
       "channel": "news"
     },
     {
       "key": "games",
       "title": "🎮 Games",
       "q": "games gameplay",
-      "min": 120,
+      "min": 60,
       "channel": "videogames"
     },
     {
       "key": "receitas",
       "title": "🍳 Receitas e culinária",
       "q": "receitas culinária",
-      "min": 120,
-      "channel": "lifestyle"
+      "min": 60,
+      "channel": "food"
     }
   ],
   "categorias": {
@@ -91,55 +105,102 @@
         "live": true
       }
     ],
+    "filmes": [
+      {
+        "key": "fi-0",
+        "title": "Filmes completos",
+        "q": "filme completo",
+        "min": 300,
+        "channel": "film"
+      },
+      {
+        "key": "fi-1",
+        "title": "Filmes brasileiros",
+        "q": "filme brasileiro",
+        "min": 300,
+        "channel": "film"
+      },
+      {
+        "key": "fi-2",
+        "title": "Documentários",
+        "q": "documentário",
+        "min": 300
+      },
+      {
+        "key": "fi-3",
+        "title": "Curtas-metragens",
+        "q": "curta-metragem",
+        "min": 60
+      },
+      {
+        "key": "fi-4",
+        "title": "Animação e desenhos",
+        "q": "animação desenho",
+        "min": 60
+      },
+      {
+        "key": "fi-5",
+        "title": "Séries e novelas",
+        "q": "série novela episódio",
+        "min": 300
+      },
+      {
+        "key": "fi-6",
+        "title": "Clássicos e domínio público",
+        "q": "filme clássico domínio público",
+        "min": 300,
+        "channel": "film"
+      }
+    ],
     "musica": [
       {
         "key": "mu-0",
         "title": "Clipes mais vistos",
         "q": "clipe oficial",
-        "min": 120,
+        "min": 60,
         "channel": "music",
-        "sort": "visited-week"
+        "sort": "visited-month"
       },
       {
         "key": "mu-1",
         "title": "Sertanejo",
         "q": "sertanejo",
-        "min": 120,
+        "min": 60,
         "channel": "music"
       },
       {
         "key": "mu-2",
         "title": "Funk",
         "q": "funk",
-        "min": 120,
+        "min": 60,
         "channel": "music"
       },
       {
         "key": "mu-3",
         "title": "Pagode e samba",
         "q": "pagode samba",
-        "min": 120,
+        "min": 60,
         "channel": "music"
       },
       {
         "key": "mu-4",
         "title": "Rock nacional",
         "q": "rock nacional",
-        "min": 120,
+        "min": 60,
         "channel": "music"
       },
       {
         "key": "mu-5",
         "title": "MPB",
         "q": "mpb",
-        "min": 120,
+        "min": 60,
         "channel": "music"
       },
       {
         "key": "mu-6",
         "title": "Gospel",
         "q": "gospel louvor",
-        "min": 120,
+        "min": 60,
         "channel": "music"
       }
     ],
@@ -148,42 +209,42 @@
         "key": "es-0",
         "title": "Futebol: melhores momentos",
         "q": "futebol melhores momentos",
-        "min": 60,
+        "min": 30,
         "channel": "sport"
       },
       {
         "key": "es-1",
         "title": "Gols e golaços",
         "q": "gols golaços",
-        "min": 30,
+        "min": 15,
         "channel": "sport"
       },
       {
         "key": "es-2",
         "title": "Vôlei",
         "q": "vôlei",
-        "min": 60,
+        "min": 30,
         "channel": "sport"
       },
       {
         "key": "es-3",
         "title": "MMA e lutas",
         "q": "mma lutas",
-        "min": 60,
+        "min": 30,
         "channel": "sport"
       },
       {
         "key": "es-4",
         "title": "Automobilismo",
-        "q": "fórmula 1 automobilismo",
-        "min": 60,
+        "q": "automobilismo corrida",
+        "min": 30,
         "channel": "sport"
       },
       {
         "key": "es-5",
         "title": "Basquete",
-        "q": "basquete nba",
-        "min": 60,
+        "q": "basquete",
+        "min": 30,
         "channel": "sport"
       }
     ],
@@ -192,30 +253,30 @@
         "key": "hu-0",
         "title": "Comédia",
         "q": "comédia",
-        "min": 60,
+        "min": 30,
         "channel": "fun"
       },
       {
         "key": "hu-1",
         "title": "Pegadinhas",
         "q": "pegadinhas",
-        "min": 60,
+        "min": 30,
         "channel": "fun"
       },
       {
         "key": "hu-2",
         "title": "Stand-up",
         "q": "stand up comedy",
-        "min": 120,
+        "min": 60,
         "channel": "fun"
       },
       {
         "key": "hu-3",
         "title": "Vídeos engraçados",
         "q": "vídeos engraçados",
-        "min": 30,
+        "min": 15,
         "channel": "fun",
-        "sort": "visited-week"
+        "sort": "visited-month"
       }
     ],
     "noticias": [
@@ -223,35 +284,35 @@
         "key": "no-0",
         "title": "Notícias de hoje",
         "q": "notícias hoje",
-        "min": 60,
+        "min": 30,
         "channel": "news"
       },
       {
         "key": "no-1",
         "title": "Política",
         "q": "política brasil",
-        "min": 60,
+        "min": 30,
         "channel": "news"
       },
       {
         "key": "no-2",
         "title": "Economia",
         "q": "economia",
-        "min": 60,
+        "min": 30,
         "channel": "news"
       },
       {
         "key": "no-3",
         "title": "Mundo",
         "q": "notícias mundo",
-        "min": 60,
+        "min": 30,
         "channel": "news"
       },
       {
         "key": "no-4",
         "title": "Tecnologia",
         "q": "tecnologia",
-        "min": 60,
+        "min": 30,
         "channel": "tech"
       }
     ],
@@ -260,35 +321,35 @@
         "key": "ga-0",
         "title": "Gameplays",
         "q": "gameplay",
-        "min": 120,
+        "min": 60,
         "channel": "videogames"
       },
       {
         "key": "ga-1",
         "title": "Minecraft",
         "q": "minecraft",
-        "min": 120,
+        "min": 60,
         "channel": "videogames"
       },
       {
         "key": "ga-2",
         "title": "Free Fire",
         "q": "free fire",
-        "min": 120,
+        "min": 60,
         "channel": "videogames"
       },
       {
         "key": "ga-3",
         "title": "GTA",
         "q": "gta",
-        "min": 120,
+        "min": 60,
         "channel": "videogames"
       },
       {
         "key": "ga-4",
         "title": "Lançamentos",
         "q": "lançamento game trailer",
-        "min": 30,
+        "min": 15,
         "channel": "videogames"
       }
     ]
